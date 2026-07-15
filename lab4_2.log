@@ -1,0 +1,32 @@
+/Users/alvin/Documents/modul 4/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/alvin/Documents/modul 4/venv/lib/python3.9/site-packages/torch/amp/autocast_mode.py:266: UserWarning: User provided device_type of 'cuda', but CUDA is not available. Disabling
+  warnings.warn(
+Using device: mps
+Loading Stable Diffusion pipeline...
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files:   8%|▊         | 1/13 [00:01<00:20,  1.73s/it]Fetching 13 files:  23%|██▎       | 3/13 [00:02<00:06,  1.60it/s]Fetching 13 files:  38%|███▊      | 5/13 [04:45<09:44, 73.08s/it]Fetching 13 files:  85%|████████▍ | 11/13 [29:39<06:28, 194.06s/it]Fetching 13 files: 100%|██████████| 13/13 [29:39<00:00, 136.86s/it]
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00, 23.56it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 27.85it/s]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+
+Generating image 1/3: A serene mountain landscape at sunset, photorealistic, 4k
+  0%|          | 0/25 [00:00<?, ?it/s]  4%|▍         | 1/25 [00:03<01:14,  3.12s/it] 12%|█▏        | 3/25 [00:03<00:19,  1.14it/s] 20%|██        | 5/25 [00:03<00:09,  2.13it/s] 28%|██▊       | 7/25 [00:03<00:05,  3.23it/s] 36%|███▌      | 9/25 [00:03<00:03,  4.40it/s] 44%|████▍     | 11/25 [00:04<00:02,  5.58it/s] 52%|█████▏    | 13/25 [00:04<00:01,  6.67it/s] 60%|██████    | 15/25 [00:04<00:01,  7.66it/s] 68%|██████▊   | 17/25 [00:04<00:00,  8.47it/s] 76%|███████▌  | 19/25 [00:04<00:00,  9.16it/s] 84%|████████▍ | 21/25 [00:04<00:00,  9.63it/s] 92%|█████████▏| 23/25 [00:05<00:00, 10.06it/s]100%|██████████| 25/25 [00:05<00:00, 10.42it/s]100%|██████████| 25/25 [00:05<00:00,  4.74it/s]
+Saved output_1.png
+
+Generating image 2/3: A futuristic city with flying cars, neon lights, cyberpunk style
+  0%|          | 0/25 [00:00<?, ?it/s]  4%|▍         | 1/25 [00:00<00:04,  5.65it/s] 12%|█▏        | 3/25 [00:00<00:02,  8.99it/s] 20%|██        | 5/25 [00:00<00:01, 10.05it/s] 28%|██▊       | 7/25 [00:00<00:01, 10.54it/s] 36%|███▌      | 9/25 [00:00<00:01, 10.78it/s] 44%|████▍     | 11/25 [00:01<00:01, 10.95it/s] 52%|█████▏    | 13/25 [00:01<00:01, 11.01it/s] 60%|██████    | 15/25 [00:01<00:00, 11.07it/s] 68%|██████▊   | 17/25 [00:01<00:00, 11.11it/s] 76%|███████▌  | 19/25 [00:01<00:00, 11.15it/s] 84%|████████▍ | 21/25 [00:01<00:00, 11.18it/s] 92%|█████████▏| 23/25 [00:02<00:00, 11.21it/s]100%|██████████| 25/25 [00:02<00:00, 11.20it/s]100%|██████████| 25/25 [00:02<00:00, 10.81it/s]
+Saved output_2.png
+
+Generating image 3/3: A cat wearing a spacesuit floating in space, digital art
+  0%|          | 0/25 [00:00<?, ?it/s]  4%|▍         | 1/25 [00:00<00:04,  5.65it/s] 12%|█▏        | 3/25 [00:00<00:02,  9.00it/s] 20%|██        | 5/25 [00:00<00:01, 10.09it/s] 28%|██▊       | 7/25 [00:00<00:01, 10.59it/s] 36%|███▌      | 9/25 [00:00<00:01, 10.85it/s] 44%|████▍     | 11/25 [00:01<00:01, 11.02it/s] 52%|█████▏    | 13/25 [00:01<00:01, 11.12it/s] 60%|██████    | 15/25 [00:01<00:00, 11.17it/s] 68%|██████▊   | 17/25 [00:01<00:00, 11.16it/s] 76%|███████▌  | 19/25 [00:01<00:00, 11.17it/s] 84%|████████▍ | 21/25 [00:01<00:00, 11.18it/s] 92%|█████████▏| 23/25 [00:02<00:00, 11.18it/s]100%|██████████| 25/25 [00:02<00:00, 11.19it/s]100%|██████████| 25/25 [00:02<00:00, 10.84it/s]
+Saved output_3.png
+
+--- Experimenting with guidance scale ---
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:00<00:03,  5.63it/s] 15%|█▌        | 3/20 [00:00<00:01,  8.97it/s] 25%|██▌       | 5/20 [00:00<00:01, 10.03it/s] 35%|███▌      | 7/20 [00:00<00:01, 10.48it/s] 45%|████▌     | 9/20 [00:00<00:01, 10.74it/s] 55%|█████▌    | 11/20 [00:01<00:00, 10.93it/s] 65%|██████▌   | 13/20 [00:01<00:00, 11.06it/s] 75%|███████▌  | 15/20 [00:01<00:00, 11.14it/s] 85%|████████▌ | 17/20 [00:01<00:00, 11.21it/s] 95%|█████████▌| 19/20 [00:01<00:00, 11.25it/s]100%|██████████| 20/20 [00:01<00:00, 10.76it/s]
+Saved dragon_gs_2.0.png (guidance scale = 2.0)
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:00<00:03,  5.63it/s] 15%|█▌        | 3/20 [00:00<00:01,  8.82it/s] 25%|██▌       | 5/20 [00:00<00:01,  9.85it/s] 35%|███▌      | 7/20 [00:00<00:01, 10.40it/s] 45%|████▌     | 9/20 [00:00<00:01, 10.74it/s] 55%|█████▌    | 11/20 [00:01<00:00, 10.95it/s] 65%|██████▌   | 13/20 [00:01<00:00, 11.07it/s] 75%|███████▌  | 15/20 [00:01<00:00, 11.17it/s] 85%|████████▌ | 17/20 [00:01<00:00, 11.23it/s] 95%|█████████▌| 19/20 [00:01<00:00, 11.29it/s]100%|██████████| 20/20 [00:01<00:00, 10.75it/s]
+Saved dragon_gs_7.5.png (guidance scale = 7.5)
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:00<00:03,  5.69it/s] 15%|█▌        | 3/20 [00:00<00:01,  9.03it/s] 25%|██▌       | 5/20 [00:00<00:01, 10.08it/s] 35%|███▌      | 7/20 [00:00<00:01, 10.57it/s] 45%|████▌     | 9/20 [00:00<00:01, 10.81it/s] 55%|█████▌    | 11/20 [00:01<00:00, 10.96it/s] 65%|██████▌   | 13/20 [00:01<00:00, 11.09it/s] 75%|███████▌  | 15/20 [00:01<00:00, 11.16it/s] 85%|████████▌ | 17/20 [00:01<00:00, 11.16it/s] 95%|█████████▌| 19/20 [00:01<00:00, 11.11it/s]100%|██████████| 20/20 [00:01<00:00, 10.73it/s]
+Saved dragon_gs_15.0.png (guidance scale = 15.0)
+
+Lab 4.2 complete. Check the output images.
